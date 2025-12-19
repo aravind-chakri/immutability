@@ -87,6 +87,8 @@ public Address getAddress() {
 ```
 Prevents external code from mutating the internal state via the getter.
 
+---
+
 ### Immutability in Action
 
 Even though Address is mutable, the Person object remains unchanged:
@@ -100,42 +102,38 @@ person.getAddress().setCity("Mumbai"); // Does NOT affect person
 
 To change the address, a new Person instance must be created.
 
+---
+
 ### Key Design Principles Demonstrated
 
 * Immutability by design
-
 * Defensive copying
-
 * Clear separation of identity vs state
-
 * Safe object composition
-
 * Encapsulation of mutable objects
+
+---
 
 ### When to Use This Pattern
 
 Recommended when:
 * Building thread-safe applications
-
 * Working with concurrent systems
-
 * Implementing event-driven or distributed systems
-
 Use cautiously when:
-
 * Objects require frequent updates
-
 * Working heavily with ORMs without proper configuration
+
+---
 
 ## Summary
 
 * Immutable objects are never modified; they are replaced
-
 * Mutable objects represent changeable state
-
 * Defensive copying prevents immutability leaks
-
 * Proper design leads to safer, more maintainable code
+
+---
 
 ## Author
 
