@@ -120,7 +120,6 @@ Recommended when:
 * Building thread-safe applications
 * Working with concurrent systems
 * Implementing event-driven or distributed systems
-
 Use cautiously when:
 * Objects require frequent updates
 * Working heavily with ORMs without proper configuration
